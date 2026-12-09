@@ -1,0 +1,25 @@
+{% extends "__layout.twig" %}
+
+{% block content %}
+    <h1>Добавление типа блюда</h1>
+    {% if message %}
+        <div class="alert alert-info">
+            {{ message }}
+        </div>
+    {% endif %}
+    <form method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label for="type-name" class="form-label">Название</label>
+            <input id="type-name" name="name" class="form-control"
+                   maxlength="100" required>
+        </div>
+
+        <div class="mb-3">
+            <label for="type-image" class="form-label">Изображение</label>
+            <input id="type-image" type="file" name="image"
+                   class="form-control" accept="image/jpeg,image/png,image/webp" required>
+        </div>
+
+        <button class="btn btn-primary" type="submit">Добавить тип</button>
+    </form>
+{% endblock %}

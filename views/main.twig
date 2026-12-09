@@ -1,0 +1,9 @@
+{% extends "__layout.twig" %}
+
+{% block content %}
+<div class="d-flex flex-wrap gap-3 mt-3">
+    {% for item in food_objects %}
+        {% include "__main_item.twig" %}
+    {% endfor %}
+</div>
+{% endblock %}
